@@ -1,6 +1,7 @@
 package pages;
 
 import CommonlyUsedMethods.Utility;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -17,6 +18,8 @@ public class EcomLoginPage {
     private WebElement passwordField;
     @FindBy(id = "btn-admin-signin")
     private WebElement accessDashboardButton;
+    @FindBy(id = "#link-signup")
+    private  WebElement link_signup;
 
     //constructor
     public EcomLoginPage(WebDriver driver) {
@@ -41,7 +44,9 @@ public class EcomLoginPage {
     }
 
     public void clickOnAccessDashBoardButton(WebDriver driver) {
-        Utility.scrollIntoView(driver,accessDashboardButton);
+      // Utility.scrollIntoView(driver,link_signup);
+        ((JavascriptExecutor) driver)
+                .executeScript("window.scrollBy(0,9000);");
         accessDashboardButton.click();
         System.out.println("clicking on access dashboard button");
     }

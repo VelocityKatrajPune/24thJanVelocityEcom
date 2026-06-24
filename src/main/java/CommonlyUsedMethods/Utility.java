@@ -33,7 +33,8 @@ public class Utility {
     public static void takeScreenShot(WebDriver driver, String fileName) throws IOException {
         String timeStamp = new SimpleDateFormat("yyyy_MM_dd_HH_mm_ss").format(new Date());
         File src = ((TakesScreenshot) driver).getScreenshotAs(OutputType.FILE);
-        File dest = new File("./screenshotEvidences/" + fileName + timeStamp + ".png");
+        String projectPath=System.getProperty("user.dir");
+        File dest = new File(projectPath+"/screenshotEvidences/" + fileName + timeStamp + ".png");
         System.out.println("screenshot taken, saved at " + dest);
         FileHandler.copy(src, dest);
     }
