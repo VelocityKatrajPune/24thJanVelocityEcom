@@ -1,9 +1,7 @@
 package testNGStudy;
 
 import org.testng.Reporter;
-import org.testng.annotations.AfterMethod;
-import org.testng.annotations.BeforeMethod;
-import org.testng.annotations.Test;
+import org.testng.annotations.*;
 
 public class TestNGAnnotations {
     @AfterMethod
@@ -19,7 +17,6 @@ public class TestNGAnnotations {
         Reporter.log("login", true);
         Reporter.log("navigate to recharge module");
     }
-
 
     @Test   //method
     public void rechargeMobile() {
@@ -41,5 +38,17 @@ public class TestNGAnnotations {
         Reporter.log("==========================================", true);
     }
 
+    @BeforeClass
+    public void beforeClass() {
+        Reporter.log("select browser eg:chrome, edge", true);
+        Reporter.log("user specifications", true);
+
+    }
+
+    @AfterClass
+    public void afterClass() {
+        Reporter.log("destroy object", true);
+        Reporter.log("generate test reports", true);
+    }
 
 }
