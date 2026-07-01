@@ -1,0 +1,9 @@
+<suite name="SuiteName">
+    <test name="TestName">
+        <classes>
+            <class name="testNGStudy.TestNGAnnotations"/>
+            <class name="testNGStudy.TestNGKeyWords"/>
+            <class name="testNGStudy.TestNGKeyWords1"/>
+        </classes>
+    </test>
+</suite>

@@ -1,5 +1,6 @@
 package testNGStudy;
 
+import org.testng.Assert;
 import org.testng.Reporter;
 import org.testng.annotations.Test;
 
@@ -17,13 +18,38 @@ public class TestNGKeyWords {
 //    }
 
 
-    @Test(priority = -1)
-    public void Zlogin() {
-        Reporter.log("login done", true);
+//    @Test(priority = -1)
+//    public void Zlogin() {
+//        Reporter.log("login done", true);
+//    }
+//
+//    @Test(priority = -1)
+//    public void Alogout() {
+//        Reporter.log("logged out..", true);
+//    }
+
+//    @Test(enabled = false)
+//    public void display1() {
+//        Reporter.log("display1 is running", true);
+//    }
+//
+//    @Test
+//    public void display2() {
+//        Reporter.log("display2 is running", true);
+//    }
+
+    @Test(dependsOnMethods = {"zOTP"})
+    public void apayment1()
+    {
+        Reporter.log("payment is processing", true);
     }
 
-    @Test(priority = -1)
-    public void Alogout() {
-        Reporter.log("logged out..", true);
+    @Test
+    public void zOTP()
+    {
+        Assert.fail();
+        Reporter.log("OTP received", true);
     }
+
+
 }
