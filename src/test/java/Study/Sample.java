@@ -11,7 +11,7 @@ public class Sample {
         WebDriver driver = new ChromeDriver();
         driver.get("https://x.com/");
         System.out.println("test");
-        Reporter.log("launchApplication1 running", false);
+        Reporter.log("launchApplication1 running", true);
     }
 
     @Test

@@ -4,15 +4,15 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
+import org.testng.annotations.Parameters;
 import org.testng.annotations.Test;
 
 public class AmzonEcom {
 
-    String browser = "firefox";
     WebDriver driver;
 
-    @Test
-    public void launchAmazon() {
+    @Test @Parameters("browser")
+    public void launchAmazon(String browser) {
         if (browser.equals("chrome")) {
             driver = new ChromeDriver();
 
@@ -21,7 +21,6 @@ public class AmzonEcom {
 
         } else if (browser.equals("firefox")) {
             driver = new FirefoxDriver();
-
         }
 
         driver.get("https://www.amazon.in/");
