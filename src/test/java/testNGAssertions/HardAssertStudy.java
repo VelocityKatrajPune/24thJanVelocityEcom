@@ -52,14 +52,14 @@ public class HardAssertStudy {
 
     @Test
     public void hardAssertDisadvantage() {
-        //there should be text
-        //text must be same
-        String text1 = null;
-        String text2 = "hello";
+            //there should be text
+            //text must be same
+            String text1 = null;
+            String text2 = "hello";
 
-        Assert.assertNotNull(text1, "text is null, TC fail");
-        Assert.assertEquals(text1, text2, "text is not equal TC fail");
-        Reporter.log("Happy Testing", true);
+            Assert.assertNotNull(text1, "text is null, TC fail");
+            Assert.assertEquals(text1, text2, "text is not equal TC fail");
+            Reporter.log("Happy Testing", true);
 
     }
 

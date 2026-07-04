@@ -16,6 +16,10 @@
             <configuration>
                 <suiteXmlFiles>
                     <suiteXmlFile>testNGXML/testng.xml</suiteXmlFile>
+                    <suiteXmlFile>testNGXML/testngCBT.xml</suiteXmlFile>
+                    <suiteXmlFile>testNGXML/testngEcomGroups.xml</suiteXmlFile>
+                    <suiteXmlFile>testNGXML/testngMethods.xml</suiteXmlFile>
+
                 </suiteXmlFiles>
             </configuration>
         </plugin>
